@@ -1,0 +1,48 @@
+{
+    "reason": "Koreksi alamat ID 7 ke E3 No. 9 atas permintaan pengguna; ID 8 tetap D4 No. 2.",
+    "user": {
+        "id": 7,
+        "name": "Risydha Lyna Dewi Azizah",
+        "username": "risydha_lyna",
+        "password": "$2y$12$U5owinNu48EZ1e4uwHBz8eVGs9rxctbjFfDMRn1nhzPaYEvCNRwmO",
+        "role": "warga",
+        "rt_id": 2,
+        "block": "D4",
+        "house_number": "2",
+        "is_active": 1,
+        "must_change_password": 0,
+        "registration_status": "approved",
+        "rejection_reason": null,
+        "approved_at": "2026-10-27 13:21:35",
+        "remember_token": null,
+        "created_at": "2026-10-27 13:09:50",
+        "updated_at": "2026-10-27 13:21:35"
+    },
+    "houses": [
+        {
+            "id": 2,
+            "rt_id": 2,
+            "block": "D4",
+            "house_number": "2",
+            "current_user_id": 7,
+            "created_at": "2026-10-27T06:21:35.000000Z",
+            "updated_at": "2026-10-27T06:21:35.000000Z"
+        }
+    ],
+    "residencies": [
+        {
+            "id": 1,
+            "house_id": 2,
+            "user_id": 7,
+            "resident_name": "Risydha Lyna Dewi Azizah",
+            "block": "D4",
+            "house_number": "2",
+            "started_at": "2026-10-27T06:21:35.000000Z",
+            "moved_at": null,
+            "move_note": null,
+            "recorded_by": null,
+            "created_at": "2026-10-27T06:21:35.000000Z",
+            "updated_at": "2026-10-27T06:21:35.000000Z"
+        }
+    ]
+}

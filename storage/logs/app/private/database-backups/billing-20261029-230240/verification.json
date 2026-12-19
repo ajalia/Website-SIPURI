@@ -1,0 +1,58 @@
+{
+    "address_write_locks": {
+        "count": 1,
+        "hash": "037c9214eef74cc3887f3a4f085b4e17d76280dafd273b0ee160c09c4ba1cfd4"
+    },
+    "cache": {
+        "count": 8,
+        "hash": "5bf365546c190da4d53211ec91cf6935884b470a402291fdab12e32f45a056c8"
+    },
+    "cache_locks": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "failed_jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "house_residencies": {
+        "count": 2,
+        "hash": "d14c24610e09b69c33f72991cf0e0c190323e36a3832a708849ff8870e6140e1"
+    },
+    "houses": {
+        "count": 2,
+        "hash": "20aa4c49c04706500c68722b91c8ca36f349e49ea7969630912145d0f50f778d"
+    },
+    "job_batches": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "migrations": {
+        "count": 5,
+        "hash": "1c6578f56490c5ceffe494a2e8e05aed9ec675351ce6245d9886503cb00f1edf"
+    },
+    "registration_reviews": {
+        "count": 3,
+        "hash": "93ddedc0e7884028da6136de9989cfdae23e401a88f92fef8cd315499874e795"
+    },
+    "residency_changes": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "rts": {
+        "count": 5,
+        "hash": "efa05ffac626190a49b106e9a6d389227fabe1161ea3592d33a5468af9265715"
+    },
+    "sessions": {
+        "count": 9,
+        "hash": "55f03f72701af0e99a13dd99d081d513d0b8afab756454cbd161d2407fdfa788"
+    },
+    "users": {
+        "count": 7,
+        "hash": "17a4b91b29287aa1f81d6696accfc77fafba0d717ca36b14285b1f347e64fcf8"
+    }
+}

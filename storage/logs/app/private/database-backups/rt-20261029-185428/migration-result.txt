@@ -1,0 +1,3 @@
+RT migration completed. All pre-existing table values unchanged except migration history.
+Backfilled residencies: 1
+New tables: house_residencies, residency_changes (InnoDB).

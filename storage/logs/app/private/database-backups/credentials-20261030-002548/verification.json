@@ -1,0 +1,78 @@
+{
+    "address_write_locks": {
+        "count": 1,
+        "hash": "037c9214eef74cc3887f3a4f085b4e17d76280dafd273b0ee160c09c4ba1cfd4"
+    },
+    "cache": {
+        "count": 16,
+        "hash": "846d58b5834f77b95c2da104e3c5bdd63797ca6990f7c2429dae76885c1f1ccf"
+    },
+    "cache_locks": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dues_income_entries": {
+        "count": 2,
+        "hash": "5d474f394992c74ef215830de360773bb11b17947e7452aaf853a3c051a97351"
+    },
+    "dues_periods": {
+        "count": 2,
+        "hash": "6acbd6e04864b345b1fb2c600ae1f427e3a565203aaf50bee3e7d3c04d1766e0"
+    },
+    "failed_jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "house_residencies": {
+        "count": 6,
+        "hash": "c84099542277f2614c066f853b83d353b0015d877bcd98f6c31a20299267d8f7"
+    },
+    "houses": {
+        "count": 6,
+        "hash": "636c10abb0252b475293b7b354c2861dae36f9b1c9bee846ceb2e5f61c1125ea"
+    },
+    "invoices": {
+        "count": 12,
+        "hash": "a975e0136cfebb2836e1c7a4c9b96a42de676fb116efc5bb3c4db92c4c9740dd"
+    },
+    "job_batches": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "migrations": {
+        "count": 6,
+        "hash": "e99275c52a39f5471abf4ed7c19c17f5ecbc71234c31244af0f594165c69e27d"
+    },
+    "payment_accounts": {
+        "count": 1,
+        "hash": "f2b8924f354d13dcfbb20bf16f331992469a3d1a3fbf1670c69a6681f9a0b939"
+    },
+    "payment_submissions": {
+        "count": 3,
+        "hash": "f2be0873da1d0a00875b1650c1506fa20251e7bb08cdba0680f442fb20987426"
+    },
+    "registration_reviews": {
+        "count": 7,
+        "hash": "04be15bb8831c9a621e994bb615d833ee2ae571f97b35a3160a9b286c1433268"
+    },
+    "residency_changes": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "rts": {
+        "count": 5,
+        "hash": "efa05ffac626190a49b106e9a6d389227fabe1161ea3592d33a5468af9265715"
+    },
+    "sessions": {
+        "count": 5,
+        "hash": "70663557a28f237c8ec3fd6b22d80b1e883c43b36a5cb6beb9b01485d8810e13"
+    },
+    "users": {
+        "count": 10,
+        "hash": "582a8f80bbfd94a096e7834d3cdfb0b6fbab8f03b171e4e37cd48346e099af13"
+    }
+}

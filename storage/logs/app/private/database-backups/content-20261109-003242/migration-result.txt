@@ -1,0 +1,1 @@
+Public content migration complete. Original tables/field values preserved. New InnoDB public_content_locks singleton and empty public_contents. No example content, official photos, accounts, or financial data inserted.

@@ -1,0 +1,16 @@
+﻿SIPURI SQLite -> MariaDB migration completed.
+Server: MariaDB 10.4.32, 127.0.0.1:3306.
+Active database: sipuri. Driver: mariadb. Engine: InnoDB.
+Backup: storage/app/private/database-backups/20261029-113142/
+Backup contains consistent SQLite snapshot, .env.backup, database-config.php.backup.
+Original database/database.sqlite retained.
+Counts: rts=5; users=5; houses=1; registration_reviews=1; sessions=3; cache=4; cache_locks=0; jobs=0; job_batches=0; failed_jobs=0; migrations=3.
+All imported column values compared to SQLite snapshot, including password hashes.
+Foreign keys enabled during import. Explicit relationship checks: 0 orphan records.
+AUTO_INCREMENT respects both MAX(id) and SQLite historical sequence.
+Test database: sipuri_test_20261029_173243 (kept; not deleted).
+RegistrationFlowTest: 14 passed, 124 assertions. Tests use isolated MariaDB schema with array session/cache.
+Connection verified again after tests: mariadb/sipuri, users=5, migrations=3, zero orphan records.
+Start: enable Apache/MariaDB in XAMPP as needed; from project root run powershell -ExecutionPolicy Bypass -File scripts/start.ps1, open http://127.0.0.1:8000.
+Rollback connection if needed: copy this backup's .env.backup to project .env and run php artisan config:clear. Review config/database.php against database-config.php.backup if reverting schema defaults too. MariaDB is not deleted by rollback.
+Security: keep backups private, never add to Git, serve only project public/.

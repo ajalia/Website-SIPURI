@@ -1,0 +1,472 @@
+{
+    "address_write_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "cache": {
+        "columns": [
+            "key",
+            "value",
+            "expiration"
+        ],
+        "before": {
+            "count": 2,
+            "sha256": "da9f2a1be3baaa3ab0fcfefa5ddf6079402d0276d57bc6074687b48d72cfb96b"
+        }
+    },
+    "cache_locks": {
+        "columns": [
+            "key",
+            "owner",
+            "expiration"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "cash_books": {
+        "columns": [
+            "id",
+            "starts_on",
+            "opening_balance",
+            "configured_by",
+            "configured_at"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "cfd0f52afa7816063a95d9957abd56ab7757fed516b5bbea5da836eac8a109f1"
+        }
+    },
+    "cash_proofs": {
+        "columns": [
+            "id",
+            "source_kind",
+            "source_id",
+            "path",
+            "mime",
+            "file_size",
+            "uploaded_by",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "cash_transactions": {
+        "columns": [
+            "id",
+            "request_key",
+            "kind",
+            "transaction_date",
+            "description",
+            "amount",
+            "recorded_by",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "credential_events": {
+        "columns": [
+            "id",
+            "actor_id",
+            "target_id",
+            "actor_label",
+            "kind",
+            "nonce_hash",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "culinary_menu_photos": {
+        "columns": [
+            "id",
+            "public_content_id",
+            "image_path",
+            "request_key",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "culinary_menus": {
+        "columns": [
+            "id",
+            "public_content_id",
+            "name",
+            "price",
+            "image_path",
+            "request_key",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "dues_income_entries": {
+        "columns": [
+            "id",
+            "invoice_id",
+            "payment_submission_id",
+            "amount",
+            "transaction_date",
+            "recorded_by",
+            "recorded_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "dues_periods": {
+        "columns": [
+            "id",
+            "year",
+            "month",
+            "amount",
+            "due_date",
+            "target_count",
+            "issued_by",
+            "issued_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "failed_jobs": {
+        "columns": [
+            "id",
+            "uuid",
+            "connection",
+            "queue",
+            "payload",
+            "exception",
+            "failed_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "financial_reports": {
+        "columns": [
+            "id",
+            "year",
+            "month",
+            "version",
+            "source_fingerprint",
+            "request_hash",
+            "summary",
+            "public_rows",
+            "published_by",
+            "published_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "house_residencies": {
+        "columns": [
+            "id",
+            "house_id",
+            "user_id",
+            "resident_name",
+            "block",
+            "house_number",
+            "started_at",
+            "moved_at",
+            "move_note",
+            "recorded_by",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "houses": {
+        "columns": [
+            "id",
+            "rt_id",
+            "block",
+            "house_number",
+            "current_user_id",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "invoices": {
+        "columns": [
+            "id",
+            "dues_period_id",
+            "house_id",
+            "house_residency_id",
+            "user_id",
+            "resident_name",
+            "block",
+            "house_number",
+            "rt_number",
+            "amount",
+            "due_date",
+            "status",
+            "settled_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "job_batches": {
+        "columns": [
+            "id",
+            "name",
+            "total_jobs",
+            "pending_jobs",
+            "failed_jobs",
+            "failed_job_ids",
+            "options",
+            "cancelled_at",
+            "created_at",
+            "finished_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "jobs": {
+        "columns": [
+            "id",
+            "queue",
+            "payload",
+            "attempts",
+            "reserved_at",
+            "available_at",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "payment_accounts": {
+        "columns": [
+            "id",
+            "bank_name",
+            "account_number",
+            "account_holder",
+            "updated_by",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "payment_submissions": {
+        "columns": [
+            "id",
+            "invoice_id",
+            "user_id",
+            "paid_on",
+            "amount",
+            "proof_path",
+            "mime",
+            "file_size",
+            "bank_name",
+            "account_number",
+            "account_holder",
+            "status",
+            "pending_invoice_id",
+            "accepted_invoice_id",
+            "rejection_reason",
+            "reviewed_by",
+            "reviewed_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "public_content_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "public_contents": {
+        "columns": [
+            "id",
+            "section",
+            "singleton_key",
+            "request_key",
+            "name",
+            "description",
+            "image_path",
+            "is_visible",
+            "version",
+            "job_title",
+            "area_level",
+            "rt_id",
+            "block",
+            "house_number",
+            "opens_at",
+            "closes_at",
+            "created_by",
+            "updated_by",
+            "created_at",
+            "updated_at",
+            "schedule",
+            "maps_url"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "registration_reviews": {
+        "columns": [
+            "id",
+            "user_id",
+            "reviewer_id",
+            "decision",
+            "reason",
+            "submitted_data",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "residency_changes": {
+        "columns": [
+            "id",
+            "house_residency_id",
+            "actor_id",
+            "reason",
+            "before_data",
+            "after_data",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "rts": {
+        "columns": [
+            "id",
+            "number",
+            "is_active",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "sessions": {
+        "columns": [
+            "id",
+            "user_id",
+            "ip_address",
+            "user_agent",
+            "payload",
+            "last_activity"
+        ],
+        "before": {
+            "count": 2,
+            "sha256": "801125ca49e26e28ec54a6fcd64965e80c79b01e39229b482857c35cd2e8fbdf"
+        }
+    },
+    "staff_account_events": {
+        "columns": [
+            "id",
+            "actor_id",
+            "target_id",
+            "kind",
+            "request_hash",
+            "before_state",
+            "after_state",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "staff_account_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "users": {
+        "columns": [
+            "id",
+            "name",
+            "username",
+            "password",
+            "role",
+            "rt_id",
+            "block",
+            "house_number",
+            "is_active",
+            "must_change_password",
+            "registration_status",
+            "rejection_reason",
+            "approved_at",
+            "remember_token",
+            "created_at",
+            "updated_at",
+            "credentials_version"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    }
+}

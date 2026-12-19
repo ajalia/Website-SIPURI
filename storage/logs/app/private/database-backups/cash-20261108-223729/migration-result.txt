@@ -1,0 +1,1 @@
+Cash migration complete. All original tables/field values preserved. New cash_books unconfigured; cash_transactions/cash_proofs/financial_reports empty, all InnoDB. No example transactions or amounts inserted.

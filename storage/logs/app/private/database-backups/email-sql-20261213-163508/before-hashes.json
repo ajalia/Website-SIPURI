@@ -1,0 +1,483 @@
+{
+    "address_write_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "cache": {
+        "columns": [
+            "key",
+            "value",
+            "expiration"
+        ],
+        "before": {
+            "count": 28,
+            "sha256": "0eaa9bea15309db4afa9b16d475e80d4d556d349b267c2484d4359d4e4ce2d59"
+        }
+    },
+    "cache_locks": {
+        "columns": [
+            "key",
+            "owner",
+            "expiration"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "cash_books": {
+        "columns": [
+            "id",
+            "starts_on",
+            "opening_balance",
+            "configured_by",
+            "configured_at"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "65fce94928902b0764feb56cb1b86e1bd6392606519d8612d0eb8c3750869fc6"
+        }
+    },
+    "cash_proofs": {
+        "columns": [
+            "id",
+            "source_kind",
+            "source_id",
+            "path",
+            "mime",
+            "file_size",
+            "uploaded_by",
+            "created_at"
+        ],
+        "before": {
+            "count": 8,
+            "sha256": "fb221f35246ba0ee04bb6e357cde3baeb2e8da1d5a9b9e2707fcc43de6a42f03"
+        }
+    },
+    "cash_transactions": {
+        "columns": [
+            "id",
+            "request_key",
+            "kind",
+            "transaction_date",
+            "description",
+            "amount",
+            "recorded_by",
+            "created_at"
+        ],
+        "before": {
+            "count": 8,
+            "sha256": "fb0fd4f07bbf6481244818d8e3e27c0d720e0844629963ec20c5902daa4cf061"
+        }
+    },
+    "credential_events": {
+        "columns": [
+            "id",
+            "actor_id",
+            "target_id",
+            "actor_label",
+            "kind",
+            "nonce_hash",
+            "created_at"
+        ],
+        "before": {
+            "count": 4,
+            "sha256": "bf90051a2fe051390a87c49461e5fdba1aea9a428b85aba2f4ebdcbc05ef770c"
+        }
+    },
+    "culinary_menu_photos": {
+        "columns": [
+            "id",
+            "public_content_id",
+            "image_path",
+            "request_key",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "culinary_menus": {
+        "columns": [
+            "id",
+            "public_content_id",
+            "name",
+            "price",
+            "image_path",
+            "request_key",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "dues_income_entries": {
+        "columns": [
+            "id",
+            "invoice_id",
+            "payment_submission_id",
+            "amount",
+            "transaction_date",
+            "recorded_by",
+            "recorded_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 4,
+            "sha256": "299832616658ed3ca3c3a06b096f5485e8c83abea370152c71030ac8044e9143"
+        }
+    },
+    "dues_periods": {
+        "columns": [
+            "id",
+            "year",
+            "month",
+            "amount",
+            "due_date",
+            "target_count",
+            "issued_by",
+            "issued_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 5,
+            "sha256": "0dc90f56c7f56fdbc2077a01a399f5a46cc8a0af8b528662709a577bf10d0ab0"
+        }
+    },
+    "failed_jobs": {
+        "columns": [
+            "id",
+            "uuid",
+            "connection",
+            "queue",
+            "payload",
+            "exception",
+            "failed_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "financial_reports": {
+        "columns": [
+            "id",
+            "year",
+            "month",
+            "version",
+            "source_fingerprint",
+            "request_hash",
+            "summary",
+            "public_rows",
+            "published_by",
+            "published_at"
+        ],
+        "before": {
+            "count": 4,
+            "sha256": "5e6df1f29e6cb99b5d3a6e41aec0e8beeaa71299fbdb8a9b44f27e32781eb029"
+        }
+    },
+    "house_residencies": {
+        "columns": [
+            "id",
+            "house_id",
+            "user_id",
+            "resident_name",
+            "block",
+            "house_number",
+            "started_at",
+            "moved_at",
+            "move_note",
+            "recorded_by",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 8,
+            "sha256": "ad16d7d55392155f4a863b859d3c83808390249c7f4ed4bebfb4cf42db3b5abb"
+        }
+    },
+    "houses": {
+        "columns": [
+            "id",
+            "rt_id",
+            "block",
+            "house_number",
+            "current_user_id",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 8,
+            "sha256": "515ab38a64d27baa644d49e27120a354c37defb1ee00905012a38ef4bf0d2401"
+        }
+    },
+    "invoices": {
+        "columns": [
+            "id",
+            "dues_period_id",
+            "house_id",
+            "house_residency_id",
+            "user_id",
+            "resident_name",
+            "block",
+            "house_number",
+            "rt_number",
+            "amount",
+            "due_date",
+            "status",
+            "settled_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 34,
+            "sha256": "bdea89f1c641ff9bf89d1722854553482613278419d34446996a451f6767a012"
+        }
+    },
+    "job_batches": {
+        "columns": [
+            "id",
+            "name",
+            "total_jobs",
+            "pending_jobs",
+            "failed_jobs",
+            "failed_job_ids",
+            "options",
+            "cancelled_at",
+            "created_at",
+            "finished_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "jobs": {
+        "columns": [
+            "id",
+            "queue",
+            "payload",
+            "attempts",
+            "reserved_at",
+            "available_at",
+            "created_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "migrations": {
+        "columns": [
+            "id",
+            "migration",
+            "batch"
+        ],
+        "before": {
+            "count": 12,
+            "sha256": "af4b526a206cb6d374101d2d9237f7b6fe8b20390b9b17b6a8d6b4c9b3815583"
+        }
+    },
+    "payment_accounts": {
+        "columns": [
+            "id",
+            "bank_name",
+            "account_number",
+            "account_holder",
+            "updated_by",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "0b264724352b99d006562ca4de7882a73add2748eff004cd1761fc67f5b6692d"
+        }
+    },
+    "payment_submissions": {
+        "columns": [
+            "id",
+            "invoice_id",
+            "user_id",
+            "paid_on",
+            "amount",
+            "proof_path",
+            "mime",
+            "file_size",
+            "bank_name",
+            "account_number",
+            "account_holder",
+            "status",
+            "pending_invoice_id",
+            "accepted_invoice_id",
+            "rejection_reason",
+            "reviewed_by",
+            "reviewed_at",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 5,
+            "sha256": "52559068f045a9fc51ddb297df3a28d4fe64ed457319bb46f751ac480c67efff"
+        }
+    },
+    "public_content_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "public_contents": {
+        "columns": [
+            "id",
+            "section",
+            "singleton_key",
+            "request_key",
+            "name",
+            "description",
+            "image_path",
+            "is_visible",
+            "version",
+            "job_title",
+            "area_level",
+            "rt_id",
+            "block",
+            "house_number",
+            "opens_at",
+            "closes_at",
+            "created_by",
+            "updated_by",
+            "created_at",
+            "updated_at",
+            "schedule",
+            "maps_url"
+        ],
+        "before": {
+            "count": 11,
+            "sha256": "17d834b5297e08310bc3d09c0cea36873b7465bf4016df67508b48a2c6d112f5"
+        }
+    },
+    "registration_reviews": {
+        "columns": [
+            "id",
+            "user_id",
+            "reviewer_id",
+            "decision",
+            "reason",
+            "submitted_data",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 9,
+            "sha256": "caff4fa83ee66c8bdea2f96f220e52985df81e71b6e4aadebd5f4b5e0909ba1f"
+        }
+    },
+    "residency_changes": {
+        "columns": [
+            "id",
+            "house_residency_id",
+            "actor_id",
+            "reason",
+            "before_data",
+            "after_data",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+    },
+    "rts": {
+        "columns": [
+            "id",
+            "number",
+            "is_active",
+            "created_at",
+            "updated_at"
+        ],
+        "before": {
+            "count": 5,
+            "sha256": "f229011fee066bb98e5cce98935f0811c74d9af220b7c08b54d3fa9791a90675"
+        }
+    },
+    "sessions": {
+        "columns": [
+            "id",
+            "user_id",
+            "ip_address",
+            "user_agent",
+            "payload",
+            "last_activity"
+        ],
+        "before": {
+            "count": 3,
+            "sha256": "4f0e191cdb02f22e5c8cda7229d3feace2e3aa2f2349ffc9cb82c5355d4a456c"
+        }
+    },
+    "staff_account_events": {
+        "columns": [
+            "id",
+            "actor_id",
+            "target_id",
+            "kind",
+            "request_hash",
+            "before_state",
+            "after_state",
+            "created_at"
+        ],
+        "before": {
+            "count": 8,
+            "sha256": "c00b703709dcf7b8699689c27bfa0810f481d9fe2510f349652fbc2de89f9a6b"
+        }
+    },
+    "staff_account_locks": {
+        "columns": [
+            "id"
+        ],
+        "before": {
+            "count": 1,
+            "sha256": "d4012b4ce6073bc7515032d2cd5514f68ee037577ead484a3abad0e449312e4d"
+        }
+    },
+    "users": {
+        "columns": [
+            "id",
+            "name",
+            "username",
+            "password",
+            "role",
+            "rt_id",
+            "block",
+            "house_number",
+            "is_active",
+            "must_change_password",
+            "registration_status",
+            "rejection_reason",
+            "approved_at",
+            "remember_token",
+            "created_at",
+            "updated_at",
+            "credentials_version"
+        ],
+        "before": {
+            "count": 14,
+            "sha256": "7b19fbcc1fce5492485769f8f2f792748e1d479e3dc8aee99dc906720e87d9b8"
+        }
+    }
+}

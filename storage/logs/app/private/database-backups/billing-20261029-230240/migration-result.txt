@@ -1,0 +1,1 @@
+Billing migration completed. All existing table values preserved except migration history. Five new InnoDB tables are empty. No bank account, invoice, payment, or cash sample seeded.

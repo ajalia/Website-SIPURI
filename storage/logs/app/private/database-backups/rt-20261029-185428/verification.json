@@ -1,0 +1,46 @@
+{
+    "cache": {
+        "count": 4,
+        "hash": "3db9d2860a9ef9222ca23cd6e68998a4ab8c526225d261c9ac9196a3ffe05cd5"
+    },
+    "cache_locks": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "failed_jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "houses": {
+        "count": 1,
+        "hash": "d4b46f57ff70a7e1ad319b7044d36f160be1316be82f8fb493254fe3c6db1741"
+    },
+    "job_batches": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "jobs": {
+        "count": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "migrations": {
+        "count": 3,
+        "hash": "55d22ac418a576364d1796c3f49428bdd79c1285f093b83d1838bafe72f30911"
+    },
+    "registration_reviews": {
+        "count": 1,
+        "hash": "94e9b5babf576d218340ed6ba1ca5b92495b1fc729bcc33e03926af93309156e"
+    },
+    "rts": {
+        "count": 5,
+        "hash": "efa05ffac626190a49b106e9a6d389227fabe1161ea3592d33a5468af9265715"
+    },
+    "sessions": {
+        "count": 14,
+        "hash": "51f09ae891e0a590c8bf221c4912492d1a3c7b92848e8ce5ff283e89293cbf05"
+    },
+    "users": {
+        "count": 5,
+        "hash": "bbfd701d293785aebdfb25d742ab1f5e7e789ae19bf1c373a5b9a5881c63ef5d"
+    }
+}

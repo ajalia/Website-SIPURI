@@ -1,0 +1,8 @@
+{
+    "database": "sipuri",
+    "server": "10.4.32-MariaDB",
+    "dues_income_count": 2,
+    "earliest_income": "2026-09-08",
+    "cash_schema_present": true,
+    "problems": []
+}

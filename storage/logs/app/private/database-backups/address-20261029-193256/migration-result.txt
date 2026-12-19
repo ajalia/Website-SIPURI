@@ -1,0 +1,4 @@
+Completed; address mutex InnoDB initialized.
+Normalized rows: 0
+Issues retained for manual review: 2
+Accounts, houses, histories and credentials retained.

@@ -1,0 +1,1 @@
+Staff migration complete. All original tables/field values preserved. New InnoDB staff_account_locks singleton and empty staff_account_events. No real accounts, passwords, statuses, sessions, or financial records changed.

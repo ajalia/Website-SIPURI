@@ -1,0 +1,1 @@
+Credential migration complete. New users.credentials_version default 0 and empty InnoDB credential_events. Every original field value preserved. No real account password changed, no sessions revoked for testing.
