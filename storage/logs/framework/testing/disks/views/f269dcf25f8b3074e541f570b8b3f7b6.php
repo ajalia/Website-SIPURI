@@ -1,0 +1,3 @@
+<?php $__env->startPush('styles'); ?><link rel="stylesheet" href="<?php echo e(asset('assets/staff.css')); ?>"><link rel="stylesheet" href="<?php echo e(asset('assets/content.css')); ?>"><?php $__env->stopPush(); ?>
+<?php $__env->startPush('scripts'); ?><script src="<?php echo e(asset('assets/content.js')); ?>" defer></script><?php $__env->stopPush(); ?>
+<?php /**PATH C:\Users\Risydha Lyna D.A\Downloads\new code SIPURI\sipuri\sipuri\resources\views/content/assets.blade.php ENDPATH**/ ?>

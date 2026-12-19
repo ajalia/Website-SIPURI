@@ -1,0 +1,3 @@
+<?php if(session('success')): ?><div role="status" class="alert alert-success"><?php echo e(session('success')); ?></div><?php endif; ?>
+<?php if($errors->any()): ?><div role="alert" class="alert alert-danger"><strong>Periksa kembali isian Anda.</strong><ul class="mb-0 mt-1"><?php $__currentLoopData = $errors->all(); $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $error): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?><li><?php echo e($error); ?></li><?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?></ul></div><?php endif; ?>
+<?php /**PATH C:\Users\Risydha Lyna D.A\Downloads\new code SIPURI\sipuri\sipuri\resources\views/partials/messages.blade.php ENDPATH**/ ?>

@@ -1,0 +1,2 @@
+<?php if(filled($mapsUrl??null)): ?><a class="place-map" href="<?php echo e($mapsUrl); ?>" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a><?php else: ?><span class="public-info-unavailable">Belum tersedia</span><?php endif; ?>
+<?php /**PATH C:\Users\Risydha Lyna D.A\Downloads\new code SIPURI\sipuri\sipuri\resources\views/content/public-maps.blade.php ENDPATH**/ ?>
