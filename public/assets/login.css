@@ -4,11 +4,6 @@
 .login-page .login-header{background:#ffffffed;box-shadow:0 1px 8px #0000000a}
 .login-page .login-header-inner,.login-page .login-footer-inner{max-width:1280px;margin:auto;padding:14px 32px}
 .login-page .login-header-inner{min-height:64px;gap:20px}
-.login-page .login-brand{gap:9px;color:var(--login-primary);text-decoration:none}
-.login-page .login-brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--login-primary);color:#fff;flex-shrink:0}
-.login-page .login-brand-mark .login-icon{width:21px;height:21px}
-.login-page .login-brand strong{display:block;font-size:20px;line-height:1.2;font-weight:600;letter-spacing:-.025em}
-.login-page .login-brand small{display:block;color:#374151;font-size:12px;letter-spacing:.05em;line-height:1.5}
 .login-page .login-back{display:inline-flex;gap:6px;align-items:center;color:#263326;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;min-height:44px}
 .login-page .login-back:hover,.login-page .login-support a:hover{color:#2f6b3c;text-decoration:underline}
 .login-page .login-main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 16px 48px}
@@ -42,7 +37,6 @@
 .login-page .login-footer-inner>span{white-space:nowrap}
 @media(max-width:575.98px){
  .login-page .login-header-inner{padding:10px 16px;gap:12px}
- .login-page .login-brand small{display:none}
  .login-page .login-back{font-size:12px;white-space:normal}
  .login-page .login-main{padding:24px 16px 32px}
  .login-page .login-card{padding:28px 24px}

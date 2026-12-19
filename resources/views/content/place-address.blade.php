@@ -1,0 +1,2 @@
+@php($hasAddress=filled($place->block)&&filled($place->house_number))
+@if($hasAddress)@if($place->maps_url)<a class="place-map" href="{{ $place->maps_url }}" target="_blank" rel="noopener noreferrer"><x-house-address :block="$place->block" :number="$place->house_number"/></a>@else<span><x-house-address :block="$place->block" :number="$place->house_number"/></span>@endif @else<span class="public-info-unavailable">Belum tersedia</span>@endif

@@ -1,0 +1,1 @@
+@if($item->imageUrl())<div class="public-card-image"><img src="{{ $item->imageUrl() }}" alt="{{ $item->name }}" width="480" height="270" loading="lazy"></div>@else<div class="public-empty-image"><x-login-icon :name="$item->section==='kuliner'?'food':'building'"/><span>Foto belum tersedia</span></div>@endif
