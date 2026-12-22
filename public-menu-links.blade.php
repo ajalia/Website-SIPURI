@@ -1,0 +1,2 @@
+@php($menuPhotos=$place->menus->whereNotNull('image_path')->concat($place->menuPhotos))
+@if($menuPhotos->isNotEmpty())<span class="public-menu-links">@foreach($menuPhotos as $photo)<a class="place-map" href="{{ $photo->imageUrl() }}" target="_blank" rel="noopener noreferrer">Lihat foto menu{{ $menuPhotos->count()>1?' '.$loop->iteration:'' }}<span class="visually-hidden"> {{ $place->name }} (tab baru)</span></a>@endforeach</span>@else<span class="public-info-unavailable">Belum tersedia</span>@endif
