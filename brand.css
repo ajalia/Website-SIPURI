@@ -1,0 +1,9 @@
+/* Final local logo. Preserve the source artwork and its intrinsic aspect ratio. */
+.sipuri-brand{display:inline-flex;align-items:center;justify-content:flex-start;width:160px;max-width:100%;min-width:0;flex:0 1 160px;vertical-align:middle;text-decoration:none;margin:0;padding:0;border:0;background:none}
+.sipuri-brand .sipuri-brand-logo{display:block;width:100%;max-width:100%;height:auto;margin:0;padding:0;object-fit:contain}
+.sidebar-brand .sipuri-brand,.rt-brand-row .sipuri-brand{width:160px;flex-basis:160px}
+@media(max-width:575.98px){.login-header-inner>.sipuri-brand{width:160px;flex-basis:160px}}
+@media print{.sipuri-brand{width:160px;break-inside:avoid}}
+
+/* Compact header: logo margins must not add vertical space. */
+.login-page .login-header-inner{padding-top:10px;padding-bottom:10px;min-height:64px}

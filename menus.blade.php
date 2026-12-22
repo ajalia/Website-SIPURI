@@ -1,0 +1,6 @@
+@extends('layouts.portal')
+@section('title','Foto Menu Usaha')
+@section('content')<a href="{{ route('admin.content.edit',['section'=>'kuliner','content'=>$content]) }}">Kembali ke usaha</a><h1 class="mt-3">Foto menu {{ $content->name }}</h1><x-rt-errors/>@if(session('success'))<div class="alert alert-success">{{ session('success') }}</div>@endif<p>Unggah foto daftar makanan dan harga. Foto ini terpisah dari foto utama usaha. JPG/JPEG/PNG/WebP maksimal 5 MB per foto. Pilih ulang berkas jika validasi gagal.</p>
+@foreach($content->menus->whereNotNull('image_path') as $photo)@include('content.menu-photo-form',['legacy'=>true])@endforeach
+@foreach($content->menuPhotos as $photo)@include('content.menu-photo-form',['legacy'=>false])@endforeach
+<h2>Tambah Foto Menu</h2><form method="post" enctype="multipart/form-data" action="{{ route('admin.menu-photos.save',$content) }}" data-submit-form>@csrf<input type="hidden" name="request_key" value="{{ (string)\Illuminate\Support\Str::uuid() }}"><label class="form-label">Pilih satu atau beberapa foto menu<input class="form-control" type="file" name="photos[]" multiple required accept=".jpg,.jpeg,.png,.webp"></label><button class="btn btn-primary" data-busy-label="Mengunggah…">Simpan Foto Menu</button></form>@endsection

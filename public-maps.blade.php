@@ -1,0 +1,1 @@
+@if(filled($mapsUrl??null))<a class="place-map" href="{{ $mapsUrl }}" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a>@else<span class="public-info-unavailable">Belum tersedia</span>@endif

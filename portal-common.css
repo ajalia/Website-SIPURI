@@ -1,0 +1,24 @@
+/* Shared role portal dimensions. Never matches the public navbar or print document. */
+.sipuri-portal{--portal-sidebar-width:272px;--portal-header-height:76px;min-width:0;font-family:Inter,Arial,sans-serif}
+.sipuri-portal .sidebar,.sipuri-portal .rt-sidebar{width:var(--portal-sidebar-width)!important;--bs-offcanvas-width:var(--portal-sidebar-width);padding:24px 16px;background:#fff;border-right:1px solid #edf0eb!important;display:flex;flex-direction:column}
+.sipuri-portal .sidebar-brand,.sipuri-portal .rt-brand-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0;margin:0 8px 28px;min-height:44px}
+.sipuri-portal .sidebar-brand .sipuri-brand,.sipuri-portal .rt-brand-row .sipuri-brand{width:160px;flex-basis:160px;max-width:calc(100% - 44px)}
+.sipuri-portal .sidebar-nav,.sipuri-portal .rt-navigation{display:flex;flex-direction:column;gap:6px}
+.sipuri-portal .nav-item,.sipuri-portal .rt-nav-link{display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:44px;border-radius:999px;font-size:14px;font-weight:500;line-height:1.45;color:#414940;text-decoration:none}
+.sipuri-portal .nav-item.active,.sipuri-portal .rt-nav-link.active{background:#2f6b3c;color:white;font-weight:700}
+.sipuri-portal .nav-item .login-icon,.sipuri-portal .rt-nav-link .login-icon{width:20px;height:20px;flex:0 0 20px}
+.sipuri-portal .portal-body,.sipuri-portal .rt-body{margin-left:var(--portal-sidebar-width);min-width:0;max-width:calc(100% - var(--portal-sidebar-width))}
+.sipuri-portal .portal-header,.sipuri-portal .rt-header{box-sizing:border-box;min-height:var(--portal-header-height);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:nowrap;background:#fff;border-bottom:1px solid #edf0eb}
+.sipuri-portal .portal-header>div:first-child,.sipuri-portal .rt-header>div:first-child{min-width:0;gap:12px!important;flex:1}
+.sipuri-portal .portal-title,.sipuri-portal .rt-page-title{font-size:18px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;min-width:0}
+.sipuri-portal .portal-header>div:last-child,.sipuri-portal .rt-account{display:flex;align-items:center;gap:12px!important;min-width:0;max-width:48%;flex-shrink:0}
+.sipuri-portal .account-badge,.sipuri-portal .rt-account>span:first-child{padding:6px 12px;border-radius:999px;background:#f0f5ec;color:#374b36;font-size:12px;font-weight:500;line-height:1.4;overflow-wrap:anywhere;min-width:0}
+.sipuri-portal .finance-account-text{max-width:100%;text-align:right}.sipuri-portal .account-menu{flex-shrink:0}.sipuri-portal .account-menu-toggle{width:40px;height:40px;min-height:40px}
+.sipuri-portal .portal-main,.sipuri-portal .rt-main{padding:24px;max-width:1440px;margin:0 auto;min-width:0}
+.sipuri-portal .logout-form,.sipuri-portal .rt-logout{margin-top:auto;padding-top:28px}
+.sipuri-portal .logout-button,.sipuri-portal .rt-logout .btn{display:flex;align-items:center;gap:12px;color:#c73939;padding:10px 16px;min-height:44px;font-size:14px;font-weight:500}
+.sipuri-portal .logout-button .login-icon,.sipuri-portal .rt-logout .login-icon{width:20px;height:20px}
+@media(min-width:768px){.sipuri-portal .sidebar,.sipuri-portal .rt-sidebar{position:fixed;inset:0 auto 0 0}}
+@media(max-width:767.98px){.sipuri-portal{--portal-header-height:72px}.sipuri-portal .sidebar,.sipuri-portal .rt-sidebar{width:min(272px,calc(100vw - 24px))!important;max-width:calc(100vw - 24px)}.sipuri-portal .portal-body,.sipuri-portal .rt-body{margin-left:0;max-width:100%;width:100%}.sipuri-portal .portal-header,.sipuri-portal .rt-header{padding:10px 16px;gap:10px}.sipuri-portal .portal-header>div:first-child,.sipuri-portal .rt-header>div:first-child{gap:8px!important;flex-wrap:wrap}.sipuri-portal .portal-title,.sipuri-portal .rt-page-title{font-size:15px}.sipuri-portal .account-badge,.sipuri-portal .rt-account>span:first-child{font-size:11px;padding:5px 8px}.sipuri-portal .portal-main,.sipuri-portal .rt-main{padding:20px 16px}.sipuri-portal .account-menu-toggle{width:44px;height:44px}.sipuri-portal .menu-button,.sipuri-portal .rt-menu-button,.sipuri-portal .rt-header [data-bs-toggle="offcanvas"]{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 8px}.sipuri-portal .rt-account{gap:6px!important;max-width:46%}}
+
+.sipuri-portal .sidebar-brand>.btn-close,.sipuri-portal .rt-brand-row>.btn-close{box-sizing:border-box;width:44px;height:44px;flex:0 0 44px;margin:0;padding:12px;background-size:12px}
